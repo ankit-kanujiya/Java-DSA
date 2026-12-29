@@ -6,8 +6,10 @@ public class Case_5 {
 
         if (Math.random() > 0.5) {
             x = 10;
+        } else {
+            x = 20;
         }
-        // This below line will through error because of definite assignment is necessary.
-        // System.out.println(x);
+
+        System.out.println(x);
     }
 }
