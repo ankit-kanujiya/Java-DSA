@@ -1,8 +1,8 @@
+import java.util.Arrays;
 
 class Solution {
 
     public int minTime(int[] times) {
-
         Arrays.sort(times);
 
         int n = times.length;
@@ -31,9 +31,11 @@ class Solution {
     }
 }
 
-/*Given an array times[] of positive distinct integers, where times[i] 
-represents the time taken by the i-th person to cross a bridge. There 
-are n people standing on one side of the bridge. They have only one 
-torch, and the bridge cannot be crossed without it.*/
+/*
+Given an array times[] of positive distinct integers, where times[i]
+represents the time taken by the i-th person to cross a bridge. There
+are n people standing on one side of the bridge. They have only one
+torch, and the bridge cannot be crossed without it.
+*/
 //Bridge and Torch
 
