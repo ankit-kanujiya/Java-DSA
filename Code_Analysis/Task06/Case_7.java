@@ -33,7 +33,7 @@ class Solution {
             }
         }
 
-        ArrayList<Integer> result = new ArrayList<>();
+        ArrayList<Integer> result = new ArrayList<>(); //
 
         for (int x : ans) {
             result.add(x);
