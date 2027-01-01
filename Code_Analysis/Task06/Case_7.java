@@ -1,5 +1,6 @@
+import java.util.ArrayList;
 
-class Solution {
+class Case_7 {
 
     public ArrayList<Integer> rotation(int n) {
 

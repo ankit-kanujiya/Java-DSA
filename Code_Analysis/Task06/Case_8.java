@@ -1,7 +1,7 @@
 
 import java.util.ArrayList;
 
-class Solution {
+class Case_8 {
 
     public int minDecreasingSub(ArrayList<Integer> arr) {
 
